@@ -1,0 +1,13 @@
+{
+  "id": "SoundBrowser",
+  "name": "Sample Browser & Recorder",
+  "icon": "\ud83d\udd0d",
+  "group": "Pipeline",
+  "subGroup": "01 \u00b7 Event",
+  "kind": "web",
+  "class": "execution",
+  "description": "EVENT: SAMPLE BROWSER \u2014 cloud sample library explorer, waveform trimmer (oaTrim), audio recorder & sample tag search.",
+  "topic": "APK.audio/Gui/Display/SoundBrowser",
+  "autostart": false,
+  "app": "APK:Softapps/AUDIO.SoundBrowser/index.html"
+}
