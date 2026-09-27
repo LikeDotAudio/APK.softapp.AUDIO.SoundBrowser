@@ -9,5 +9,5 @@
   "description": "EVENT: SAMPLE BROWSER \u2014 cloud sample library explorer, waveform trimmer (oaTrim), audio recorder & sample tag search.",
   "topic": "APK.audio/Gui/Display/SoundBrowser",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO.SoundBrowser/index.html"
+  "app": "APK:Softapps/AUDIO/AUDIO.SoundBrowser/index.html"
 }
