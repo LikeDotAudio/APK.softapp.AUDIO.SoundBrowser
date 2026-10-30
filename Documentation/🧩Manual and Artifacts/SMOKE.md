@@ -4,7 +4,7 @@ Is `AUDIO.SoundBrowser` deployed? Written by `.apk.scripts/smoke.py` from the mo
 
 ← [Wiki home](../README.md)
 
-**✅ PASS** — 2/2 checks, since 2026-10-30 12:50 EDT
+**✅ PASS** — 2/2 checks, since 2026-10-30 12:51 EDT
 
 | Check | Target | Result | Detail |
 |---|---|---|---|
@@ -13,4 +13,4 @@ Is `AUDIO.SoundBrowser` deployed? Written by `.apk.scripts/smoke.py` from the mo
 
 Re-run: `python3 .apk.scripts/smoke.py PODS/POD.THIN/Softapps/AUDIO/AUDIO.SoundBrowser`
 
-<!-- smoke:sig c20139013426 since 2026-10-30 12:50 EDT -->
+<!-- smoke:sig 27178bba1a24 since 2026-10-30 12:51 EDT -->
