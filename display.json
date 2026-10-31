@@ -1,14 +1,8 @@
 {
-  "id": "SoundBrowser",
   "name": "Sample Browser & Recorder",
   "icon": "🔍",
   "group": "Pipeline",
   "subGroup": "01 · Event",
-  "kind": "web",
-  "class": "execution",
-  "description": "EVENT: SAMPLE BROWSER — PLACEHOLDER: no interface or engine in this repo yet, and its page says so. The sample trimmer and recordings list runs today inside AUDIO.Sampler (AUDIO.Sampler/libControl/SoundBrowser/oaTrim.js).",
-  "autostart": false,
-  "app": "APK:Softapps/AUDIO/AUDIO.SoundBrowser/index.html",
-  "entry": "index.html",
-  "tech": "web"
+  "description": "EVENT: SAMPLE BROWSER — a pointer: this tile opens AUDIO.Sampler, the home of the sample browser, trimmer and recorder (look for the sound browser panel). Nothing is built in this repo.",
+  "app": "APK:Softapps/AUDIO/AUDIO.Sampler/index.html"
 }
