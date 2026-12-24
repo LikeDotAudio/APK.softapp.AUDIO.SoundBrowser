@@ -8,5 +8,6 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — AUDIO.SoundBrowser |
+| [INTERFACES.md](INTERFACES.md) | APK.softapp.AUDIO.SoundBrowser — interfaces and deployment |
 | [SMOKE.md](SMOKE.md) | Smoke test — AUDIO.SoundBrowser |
 <!-- /wiki:index -->
