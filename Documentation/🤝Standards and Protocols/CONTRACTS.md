@@ -16,7 +16,7 @@ The Launch Pad walker reads this file. It is the only registration of the tile.
 
 The walker is `PODS/POD.THIN/WEB.OsApi/SRC/osapi/apps.py`. The manifest name is fixed at `WEB.OsApi/SRC/osapi/apps.py:80`.
 The function that accepts a portal `app` address is `WEB.OsApi/SRC/osapi/apps.py:113`.
-The function that puts `app` on the tile is `WEB.OsApi/SRC/osapi/apps.py:118`.
+The function that builds the tile is `WEB.OsApi/SRC/osapi/apps.py:118`; it copies `app` at `:156`.
 
 ## Address: a Sampler deep link
 * Address: `APK:Softapps/AUDIO/AUDIO.Sampler/index.html#/browser`.
@@ -28,4 +28,9 @@ The function that puts `app` on the tile is `WEB.OsApi/SRC/osapi/apps.py:118`.
 ## What the panel stores
 Favorites are in `localStorage` and on the topic `APK.audio/Gui/SoundFavorites`. The last chosen folder handle is in the IndexedDB database `oaSound`.
 
+Recordings are kept in the IndexedDB database `oaRecordings` (`AUDIO.Sampler/libControl/SoundBrowser/oaRecordings.js:29`).
+
 The Sampler owns the panel contracts. Read them in [the Sampler contracts](https://github.com/LikeDotAudio/APK.softapp.AUDIO.Sampler/tree/main/Documentation).
+
+## Audit coverage
+Read: `README.md`, `display.json`. This repository holds no other first-party file outside `Documentation/`.
