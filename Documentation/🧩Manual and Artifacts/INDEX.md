@@ -9,5 +9,6 @@ How to use it and how it is built.
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — AUDIO.SoundBrowser |
 | [INTERFACES.md](INTERFACES.md) | APK.softapp.AUDIO.SoundBrowser — interfaces and deployment |
+| [MANUAL.md](MANUAL.md) | Manual — Sample Browser & Recorder |
 | [SMOKE.md](SMOKE.md) | Smoke test — AUDIO.SoundBrowser |
 <!-- /wiki:index -->
